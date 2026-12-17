@@ -1,3 +1,9 @@
+![Tasks · A task list inspired by Google Tasks](./docs/assets/readme-masthead.svg)
+
+A to-do app for organizing tasks, marking them complete, and starring what needs attention.
+
+---
+
 # Tasks - A Google Tasks Clone
 
 This is a clone of the popular Google Tasks application, built with modern web technologies. It's a beautiful and simple todo list app designed to help you stay organized and productive.
